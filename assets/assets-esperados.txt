@@ -1,0 +1,56 @@
+ASSETS ESPERADOS — Landing Page Voeasy
+=======================================
+Suba os arquivos com EXATAMENTE estes nomes (o HTML ja aponta pra eles).
+Todas as fotos sao exibidas com recorte automatico (cover) — deixe o
+assunto principal CENTRALIZADO, porque as bordas sao cortadas conforme
+o tamanho da tela.
+
+LOGO E ICONE
+------------
+assets/img/logo.png
+   Logo oficial Voeasy. PNG com fundo transparente.
+   Altura minima 240px (largura proporcional, algo como 900x240).
+assets/img/favicon.png
+   Icone da aba do navegador. PNG quadrado 512x512.
+   Pode ser o "o" com aviao, ou o logo dentro de um quadrado.
+
+HERO — CARROSSEL (4 fotos)
+--------------------------
+assets/img/hero-nordeste.jpg
+assets/img/hero-disney.jpg
+assets/img/hero-europa.jpg
+assets/img/hero-cruzeiro.jpg
+   Foto landscape, ocupa a tela inteira. Proporcao 16:9.
+   Tamanho: 2560x1440 px. JPG comprimido (alvo < 400 KB cada).
+   Vira retrato no celular — mantenha o assunto bem no centro.
+
+CARDS DE DESTINO (4 fotos)
+--------------------------
+assets/img/destino-nordeste.jpg
+assets/img/destino-disney.jpg
+assets/img/destino-europa.jpg
+assets/img/destino-cruzeiro.jpg
+   Foto vertical. Proporcao 3:4.
+   Tamanho: 1000x1333 px. JPG comprimido (alvo < 250 KB cada).
+   No celular o corte vira 16:11 — assunto centralizado.
+
+FOTO DO TIME (1 foto)
+---------------------
+assets/img/time-voeasy.jpg
+   Thiago + equipe, foto ambientada. Proporcao 4:5 (vertical).
+   Tamanho: 1200x1500 px. JPG comprimido (alvo < 300 KB).
+   No celular o corte vira 4:3 — pessoas centralizadas.
+
+DEPOIMENTOS (4 prints)
+----------------------
+assets/depoimentos/depoimento-1.jpg
+assets/depoimentos/depoimento-2.jpg
+assets/depoimentos/depoimento-3.jpg
+assets/depoimentos/depoimento-4.jpg
+   Print de conversa de WhatsApp. Proporcao 9:16 (vertical).
+   Tamanho: aprox. 1080x1920 px. JPG ou PNG.
+   RECORTE o print para 9:16 antes de subir, deixando as
+   mensagens importantes visiveis (o frame corta as bordas).
+
+DICA: comprima os JPG (ex: tinypng.com / squoosh.app) antes de subir,
+pra pagina carregar rapido — principalmente as 4 fotos do hero.
